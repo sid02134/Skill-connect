@@ -1,0 +1,26 @@
+# IDE / Editor
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Python / Backend
+backend/venv/
+backend/.env
+backend/skillconnect.db
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Flutter / Frontend
+# Most are handled by skillconnect/.gitignore, but we add root ones for safety
+skillconnect/.dart_tool/
+skillconnect/.flutter-plugins-dependencies
+skillconnect/pubspec.lock
+skillconnect/build/
+
+# OS
+.DS_Store
+Thumbs.db
